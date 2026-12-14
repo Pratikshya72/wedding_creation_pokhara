@@ -61,4 +61,15 @@ export const services = [
     covers: ['Outdoor family sessions', 'Babies & young children', 'Small groups'],
     image: 'dsc01555',
   },
+  {
+    slug: 'decoration',
+    title: 'Wedding Decoration',
+    short: 'Every detail tells a love story -from elegant floral arrangements to complete wedding setups.',
+    body: 'Décor is designed and set up with Pokhara Wedding & Events, so the space looks as good in person as it does in your photographs. Entrance, walkway and photo corners are styled around your colours and traditions.',
+    covers: ['Floral entrance gateway', 'Garland canopy walkway', 'Rose heart arch & photo corners', 'Red-carpet aisle', 'Welcome board & seating area'],
+    image: 'decoration-gateway',
+    aspect: '4/3',
+    // extra photos shown beneath the main one on the Services page
+    gallery: ['decoration-gate-and-heart', 'decoration-walkway', 'decoration-heart-arch'],
+  },
 ]

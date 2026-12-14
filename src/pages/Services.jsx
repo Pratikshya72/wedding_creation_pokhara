@@ -5,6 +5,7 @@ import { Reveal, RevealImage } from '../components/Reveal'
 import ContactBand from '../components/ContactBand'
 import { usePageMeta } from '../hooks/usePageMeta'
 import { services } from '../data/services'
+import { alt } from '../data/photos'
 
 export default function Services() {
   usePageMeta(
@@ -53,12 +54,21 @@ export default function Services() {
                 <RevealImage>
                   <Photo
                     name={s.image}
-                    aspect={i % 3 === 1 ? '4/5' : '5/4'}
+                    aspect={s.aspect ?? (i % 3 === 1 ? '4/5' : '5/4')}
                     sizes="(min-width:1024px) 50vw, 100vw"
                     alt=""
                     position="center 35%"
                   />
                 </RevealImage>
+                {s.gallery && (
+                  <div className="mt-4 grid grid-cols-3 gap-4">
+                    {s.gallery.map((g) => (
+                      <RevealImage key={g}>
+                        <Photo name={g} aspect="1/1" sizes="(min-width:1024px) 17vw, 33vw" alt={alt(g)} />
+                      </RevealImage>
+                    ))}
+                  </div>
+                )}
               </div>
               <div className={`lg:col-span-5 ${flip ? 'lg:order-1 lg:col-start-1' : 'lg:col-start-8'}`}>
                 <Reveal>

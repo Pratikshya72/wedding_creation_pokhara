@@ -51,6 +51,11 @@ export const alts = {
   'engagement-img-8300': 'Engagement portrait in a pink lehenga and black embroidered jacket',
   'reception-dsc03209': 'Couple in a red sari and beige suit beneath a tree',
   'reception-dsc03268': 'Couple stroll along a garden path between hedges',
+  // Decoration
+  'decoration-gateway': 'Entrance gateway covered in red and ivory roses over a red carpet',
+  'decoration-gate-and-heart': 'Floral entrance gate and a red rose heart arch outside a wedding venue',
+  'decoration-walkway': 'Red-carpet walkway beneath a canopy of hanging garlands',
+  'decoration-heart-arch': 'Heart-shaped arch made of red roses',
   // Family
   dsc01555: 'A family with their baby beside a white horse on the lakeshore',
   dsc01538: 'A mother holds her baby as her partner leans in, by the lake',
